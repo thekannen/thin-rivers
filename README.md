@@ -7,6 +7,8 @@ wide**, below the usual 2 px minimum. It is loaded by
 Thin Rivers is free and unofficial. It is not made, sponsored or endorsed by
 the makers of Wonderdraft.
 
+![Five rivers on a parchment map, labelled 1 px to 5 px. The 1 px river is a fine hairline.](docs/images/widths.png)
+
 ## Install
 
 1. Install Cartouche.
