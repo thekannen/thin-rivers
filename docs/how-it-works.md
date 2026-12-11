@@ -1,6 +1,6 @@
 # How Thin Rivers works
 
-Thin Rivers changes one setting while Wonderdraft runs. It changes no files.
+Thin Rivers changes two settings while Wonderdraft runs. It changes no files.
 
 ## What sets the 2 px minimum
 
