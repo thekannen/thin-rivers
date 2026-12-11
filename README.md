@@ -26,6 +26,9 @@ also starts at 1 px.
 Rivers become part of the map when you finish drawing them, so a map keeps
 its thin rivers when it is opened without this mod.
 
+Thin Rivers uses no network services and needs no account. It writes no
+files: it changes two settings while Wonderdraft runs, and nothing on disk.
+
 How it works: [docs/how-it-works.md](docs/how-it-works.md).
 
 ## Supported versions
