@@ -1,5 +1,7 @@
 # Thin Rivers
 
+[![Listed on Cartouche](https://raw.githubusercontent.com/thekannen/cartouche-mods/main/badge.svg)](https://github.com/thekannen/cartouche-mods)
+
 A small mod for Wonderdraft that lets the river tool draw rivers **1 px
 wide**, below the usual 2 px minimum. It is loaded by
 [Cartouche](https://github.com/thekannen/cartouche), a free mod manager.
